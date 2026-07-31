@@ -52,6 +52,16 @@ Once you have saved the file, open Penumbra and import this file as you would an
 
 From here, you can then use PVPA to create the voiceline of your desires using the audio file you had in mind.
 
+## Step Six
+(addendum by spide-r)
+Once you have added the voicelines, you may wish to modify an existing icon. The plugin uses "Battle Talk Face" which is a sheet you can browse ingame with different tools. I recommend this website: https://exd.camora.dev/assets/ui/icon/073000/073000.tex This should link you directly to all of the battle talk icons this plugin can use.
+
+Pick one that isn't used, and do not forget to update the high resolution icon as well!
+
+I am not 100% on how to modify this with VFXEditor, but if you've gone this far I believe in your skills.
+
+
+
 ## Conclusion
 
 These steps can be repeated in order to do this for each sound file, and if doing this multiple times sounds tedious to you then you can attempt to modify several sound files at once by creating new tabs in the Scd Editor.
