@@ -8,7 +8,7 @@ When using VFXEditor (VFXEditor), make a habit of saving your progress as you go
 
 Download the VFXE, NPCA (NPCAnnouncer) & Penumbra plugins if you have not.
 
-In NPCA, click on **[Character, Event and Voiceline Management]**. Afterwards, select **[Create Shoutcasts]**.
+In NPCA, click on **Voicelines**. Afterwards, select **[Create]** then click **[Create Shoutcasts]**.
 
 Next, open **[Step 2: Audio Selection]** and select **[Orphaned Voice Lines]**.
 
